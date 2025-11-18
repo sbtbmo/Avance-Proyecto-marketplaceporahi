@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "637087881163",
+    "project_id": "marketplace1622",
+    "storage_bucket": "marketplace1622.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:637087881163:android:4ccb0234bde5663453c84e",
+        "android_client_info": {
+          "package_name": "com.example.marketplace"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBk1MvR7JoqBIDTdeby0sQSQFSOgwP1R-Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

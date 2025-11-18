@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "63882649866",
+    "project_id": "app-marketplaceporahi",
+    "storage_bucket": "app-marketplaceporahi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:63882649866:android:aa687ca03f2aa41b819af3",
+        "android_client_info": {
+          "package_name": "com.example.marketplace"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfqUemAgDGYPOtEuQX4jzVl-VUrqstkzk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
